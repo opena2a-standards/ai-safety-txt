@@ -4,7 +4,7 @@ The domain AI-safety declaration format. A file published at `/.well-known/ai-sa
 where a domain declares its AI-safety posture to the agents that read its content.
 
 Specified as an IETF Internet-Draft, current revision
-[draft-fane-ai-safety-txt-01](https://datatracker.ietf.org/doc/draft-fane-ai-safety-txt/).
+[draft-fane-ai-safety-txt-02](https://datatracker.ietf.org/doc/draft-fane-ai-safety-txt/).
 Spec page: [specs.opena2a.org/specs/ai-safety](https://specs.opena2a.org/specs/ai-safety).
 
 ## What it is
@@ -13,7 +13,7 @@ A robots.txt-equivalent for AI safety. A domain publishes a short text file; an 
 fetches it before acting on a page. A declaration is self-asserted: it is a hint, not
 proof. A consuming agent should check the claim against the `Attestation` record where present.
 
-Read the current draft: [`draft-fane-ai-safety-txt-01.txt`](draft-fane-ai-safety-txt-01.txt).
+Read the current draft: [`draft-fane-ai-safety-txt-02.txt`](draft-fane-ai-safety-txt-02.txt).
 To publish a declaration, start from the [example](#example) with your own values.
 
 ## Who this is for
@@ -40,7 +40,7 @@ comment. Six fields are defined.
 | `Last-Verified` | ISO 8601 date | When the declaration was last verified. |
 
 `AI-Safe` asserts provenance and intent, not a claim that the content is harmless to
-process. Section 3 of the [draft](draft-fane-ai-safety-txt-01.txt) defines each field in full.
+process. Section 3 of the [draft](draft-fane-ai-safety-txt-02.txt) defines each field in full.
 
 ## Example
 
@@ -71,8 +71,10 @@ questions.
 
 ## Documents
 
-- [`draft-fane-ai-safety-txt-01.xml`](draft-fane-ai-safety-txt-01.xml): the Internet-Draft, revision 01 (RFCXML source).
-- [`draft-fane-ai-safety-txt-01.txt`](draft-fane-ai-safety-txt-01.txt): revision 01 rendered as text.
+- [`draft-fane-ai-safety-txt-02.xml`](draft-fane-ai-safety-txt-02.xml): the Internet-Draft, revision 02 (RFCXML source).
+- [`draft-fane-ai-safety-txt-02.txt`](draft-fane-ai-safety-txt-02.txt): revision 02 rendered as text.
+- [`draft-fane-ai-safety-txt-01.xml`](draft-fane-ai-safety-txt-01.xml), [`draft-fane-ai-safety-txt-01.txt`](draft-fane-ai-safety-txt-01.txt):
+  revision 01, superseded by -02; its document date is on its first page.
 - [`draft-fane-ai-safety-txt-00.xml`](draft-fane-ai-safety-txt-00.xml), [`draft-fane-ai-safety-txt-00.txt`](draft-fane-ai-safety-txt-00.txt):
   revision 00, superseded by -01; its document date is on its first page.
 - [`docs/USE-CASES.md`](docs/USE-CASES.md): use cases, each with what you can do today and where it stops.
